@@ -1,0 +1,7 @@
+names: [ambulance, army vehicle, three wheelers -CNG-, bicycle, bus, car, garbage
+    truck, human hauler, minibus, minivan, motorbike, pickup, police car, rickshaw,
+  scooter, suv, taxi, auto rickshaw, tractor, truck, van]
+nc: 21
+path: D:/road_vehicle_detection_YOLO_
+train: train/images
+val: valid/images

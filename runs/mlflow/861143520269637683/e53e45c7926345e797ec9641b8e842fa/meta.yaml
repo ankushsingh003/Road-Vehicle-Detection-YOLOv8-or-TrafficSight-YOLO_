@@ -1,0 +1,14 @@
+artifact_uri: file:d:/road_vehicle_detection_YOLO_/runs/mlflow/861143520269637683/e53e45c7926345e797ec9641b8e842fa/artifacts
+end_time: 1770510924747
+entry_point_name: ''
+experiment_id: '861143520269637683'
+lifecycle_stage: active
+run_id: e53e45c7926345e797ec9641b8e842fa
+run_name: train
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770509356376
+status: 3
+tags: []
+user_id: ankush kumar singh
